@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lector - Biblioteca BABYLON</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav__logo">
+                <a href="index.html">BABYLON</a>
+            </div>
+            <ul class="nav__menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="libros.html">Catálogo</a></li>
+                <li><a href="autores.html">Autores</a></li>
+                <li><a href="grimorio.html">Grimorio</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <div class="lector-container">
+            <div class="lector-header">
+                <button class="btn-volver" onclick="volverAlCatalogo()">← Volver al Catálogo</button>
+                <h1 class="lector-titulo" id="titulo-libro">📜 El Libro del Pueblo</h1>
+                <div class="lector-controls">
+                    <button class="btn-control" onclick="cambiarZoom('in')">🔍+</button>
+                    <button class="btn-control" onclick="cambiarZoom('out')">🔍-</button>
+                    <button class="btn-control" onclick="toggleFullscreen()">⛶</button>
+                </div>
+            </div>
+            
+            <div class="pdf-visor-container">
+                <embed id="pdf-embed" src="" type="application/pdf" class="pdf-embed"/>
+            </div>
+        </div>
+    </main>
+
+    <script src="lector.js"></script>
+</body>
+</html> 
